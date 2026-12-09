@@ -1,0 +1,8 @@
+{
+  "name": "Saksham Calendars",
+  "description": "Printed calendar manufacturer offering wall, desk, pocket, and customised calendars for retail and corporate enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
